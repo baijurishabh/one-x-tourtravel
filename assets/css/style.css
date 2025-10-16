@@ -1,0 +1,53 @@
+/* Global */
+:root{
+  --hero-height: min(85vh, 900px);
+}
+*{box-sizing: border-box}
+body{font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;}
+.text-white-80{color: rgba(255,255,255,.85)}
+
+/* Topbar */
+.topbar{background: #1b3b5a}
+.topbar a{text-decoration:none}
+
+/* Hero */
+.hero{height: var(--hero-height); overflow: hidden}
+.hero-bg{width: 100%; height: 100%; object-fit: cover; filter: saturate(105%) contrast(105%)}
+.hero-overlay{background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.25))}
+.hero .display-3{letter-spacing: .5px}
+
+/* Tiles */
+.stat-tile{background: #f8f9fa; border-radius: 12px; padding: 16px}
+.feature-tile{background: #fff; border-radius: 14px; padding: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.06)}
+.icon-circle{width: 40px; height: 40px; display: grid; place-items: center; border-radius: 999px; font-size: 20px}
+
+/* Cards */
+.destination-card img, .place-card img{height: 210px; object-fit: cover}
+.place-card img{height: 180px}
+.card{border-radius: 16px}
+
+/* Gallery */
+.gallery-img{width:100%; height:180px; object-fit:cover; border-radius:12px}
+
+/* Testimonials */
+.avatar{width:48px; height:48px; border-radius:50%}
+.testimonial{background: #fff}
+
+/* Video hero */
+.video-hero{height: 380px; overflow: hidden}
+.video-bg{width:100%; height:100%; object-fit: cover; filter: brightness(.8)}
+.video-overlay{background: rgba(0,0,0,.35)}
+.play-btn{width:72px; height:72px}
+
+/* Footer */
+footer a{text-decoration: none}
+
+/* Utilities */
+section>.container>.text-center>h3{letter-spacing:.3px}
+
+/* Small screens */
+@media (max-width: 575.98px){
+  .hero{height: 70vh}
+  .destination-card img, .place-card img{height: 180px}
+  .gallery-img{height:140px}
+}
