@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Travel For Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar py-2 small text-white">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <i class="bi bi-telephone me-2"></i>
+        <span class="me-3">+1 800 555 0199</span>
+        <i class="bi bi-envelope me-2"></i>
+        <span>hello@travellife.com</span>
+      </div>
+      <div class="d-none d-md-flex gap-3 align-items-center">
+        <a class="text-white" href="#">Login</a>
+        <a class="text-white" href="#">Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="#">Travel<span class="text-primary">Life</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#places">Places</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#" class="btn btn-primary ms-lg-3">Book Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero position-relative">
+    <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1974&auto=format&fit=crop" alt="Sea" />
+    <div class="container h-100 position-relative">
+      <div class="row h-100 align-items-center">
+        <div class="col-lg-8">
+          <h1 class="display-3 fw-bold text-white">Travel For Life</h1>
+          <p class="lead text-white-80 mb-4">Find epic adventures and authentic experiences around the globe.</p>
+          <a href="#destinations" class="btn btn-lg btn-primary me-2">Explore</a>
+          <a href="#contact" class="btn btn-lg btn-outline-light">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About / Intro -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-5">
+          <img class="img-fluid rounded-3 shadow-sm" src="https://images.unsplash.com/photo-1458530970867-aaa3700e966d?q=80&w=1887&auto=format&fit=crop" alt="Shells" />
+        </div>
+        <div class="col-md-7">
+          <h2 class="fw-bold">Let’s Experience Travel With Us</h2>
+          <p class="text-secondary">We craft journeys that connect you with local cultures, breathtaking nature, and unforgettable memories. From city breaks to off-the-grid adventures — your next story starts here.</p>
+          <div class="row g-3 pt-2">
+            <div class="col-6 col-lg-4">
+              <div class="stat-tile">
+                <div class="fs-3 fw-bold">120+</div>
+                <div class="small text-secondary">Destinations</div>
+              </div>
+            </div>
+            <div class="col-6 col-lg-4">
+              <div class="stat-tile">
+                <div class="fs-3 fw-bold">50K</div>
+                <div class="small text-secondary">Happy Travelers</div>
+              </div>
+            </div>
+            <div class="col-6 col-lg-4">
+              <div class="stat-tile">
+                <div class="fs-3 fw-bold">4.9★</div>
+                <div class="small text-secondary">Average Rating</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Destinations -->
+  <section id="destinations" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">Popular Destinations</h3>
+        <p class="text-secondary">Hand-picked places loved by our community</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card destination-card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1887&auto=format&fit=crop" class="card-img-top" alt="Rice field">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Bali, Indonesia</h5>
+              <p class="card-text text-secondary small mb-0">Tegallalang Rice Terraces</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card destination-card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1887&auto=format&fit=crop" class="card-img-top" alt="Hiker">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Swiss Alps</h5>
+              <p class="card-text text-secondary small mb-0">Scenic mountain trails</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card destination-card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?q=80&w=1974&auto=format&fit=crop" class="card-img-top" alt="Cliff">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Amalfi Coast</h5>
+              <p class="card-text text-secondary small mb-0">Dramatic seaside villages</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour Places / Cards -->
+  <section id="places" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">Tour Places</h3>
+        <p class="text-secondary">Top picks for your next escape</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="card place-card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1887&auto=format&fit=crop" class="card-img-top" alt="Beach hut">
+            <div class="card-body">
+              <h6 class="mb-1">Maldives</h6>
+              <div class="d-flex justify-content-between align-items-center small text-secondary">
+                <span>5 days</span>
+                <span class="fw-semibold text-dark">$899</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card place-card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1969&auto=format&fit=crop" class="card-img-top" alt="Palm beach">
+            <div class="card-body">
+              <h6 class="mb-1">Phuket</h6>
+              <div class="d-flex justify-content-between align-items-center small text-secondary">
+                <span>4 days</span>
+                <span class="fw-semibold text-dark">$749</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card place-card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1887&auto=format&fit=crop" class="card-img-top" alt="Temple">
+            <div class="card-body">
+              <h6 class="mb-1">Kyoto</h6>
+              <div class="d-flex justify-content-between align-items-center small text-secondary">
+                <span>6 days</span>
+                <span class="fw-semibold text-dark">$1,099</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card place-card h-100 border-0 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1433838552652-f9a46b332c40?q=80&w=1974&auto=format&fit=crop" class="card-img-top" alt="Sunset beach">
+            <div class="card-body">
+              <h6 class="mb-1">Santorini</h6>
+              <div class="d-flex justify-content-between align-items-center small text-secondary">
+                <span>5 days</span>
+                <span class="fw-semibold text-dark">$999</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features strip -->
+      <div class="row g-3 mt-5">
+        <div class="col-sm-6 col-lg-3">
+          <div class="feature-tile h-100">
+            <div class="icon-circle bg-primary-subtle text-primary mb-2"><i class="bi bi-map"></i></div>
+            <div class="fw-semibold">Personalized Itineraries</div>
+            <div class="small text-secondary">Crafted by local experts</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="feature-tile h-100">
+            <div class="icon-circle bg-success-subtle text-success mb-2"><i class="bi bi-shield-check"></i></div>
+            <div class="fw-semibold">Best Price Guarantee</div>
+            <div class="small text-secondary">No hidden fees</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="feature-tile h-100">
+            <div class="icon-circle bg-warning-subtle text-warning mb-2"><i class="bi bi-stars"></i></div>
+            <div class="fw-semibold">Top Rated Guides</div>
+            <div class="small text-secondary">4.9 average reviews</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="feature-tile h-100">
+            <div class="icon-circle bg-danger-subtle text-danger mb-2"><i class="bi bi-bag-check"></i></div>
+            <div class="fw-semibold">Hassle-free Booking</div>
+            <div class="small text-secondary">Instant confirmation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">Tour Gallery</h3>
+        <p class="text-secondary">Moments from our travelers</p>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-md-4 col-lg-3"><img class="gallery-img" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1887&auto=format&fit=crop" alt="Mountain"></div>
+        <div class="col-6 col-md-4 col-lg-3"><img class="gallery-img" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1887&auto=format&fit=crop" alt="Traveler"></div>
+        <div class="col-6 col-md-4 col-lg-3"><img class="gallery-img" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1974&auto=format&fit=crop" alt="Peak"></div>
+        <div class="col-6 col-md-4 col-lg-3"><img class="gallery-img" src="https://images.unsplash.com/photo-1528184039930-bd03972bd974?q=80&w=1956&auto=format&fit=crop" alt="Lake"></div>
+        <div class="col-6 col-md-4 col-lg-3"><img class="gallery-img" src="https://images.unsplash.com/photo-1433838552652-f9a46b332c40?q=80&w=1974&auto=format&fit=crop" alt="Beach"></div>
+        <div class="col-6 col-md-4 col-lg-3"><img class="gallery-img" src="https://images.unsplash.com/photo-1483721310020-03333e577078?q=80&w=1974&auto=format&fit=crop" alt="City"></div>
+        <div class="col-6 col-md-4 col-lg-3"><img class="gallery-img" src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1887&auto=format&fit=crop" alt="Cathedral"></div>
+        <div class="col-6 col-md-4 col-lg-3"><img class="gallery-img" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1887&auto=format&fit=crop" alt="Village"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">What People Are Saying</h3>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="testimonial p-4 shadow-sm rounded-3 h-100">
+            <p class="mb-3">“The itinerary was perfect and the guide was incredible. We discovered hidden gems we would have never found ourselves.”</p>
+            <div class="d-flex align-items-center">
+              <img class="avatar me-3" src="https://i.pravatar.cc/80?img=12" alt="avatar" />
+              <div>
+                <div class="fw-semibold">Charlotte P.</div>
+                <div class="small text-secondary">Backpacker</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="testimonial p-4 shadow-sm rounded-3 h-100">
+            <p class="mb-3">“Booking was easy and every detail was taken care of. The Alps were magical — a trip of a lifetime!”</p>
+            <div class="d-flex align-items-center">
+              <img class="avatar me-3" src="https://i.pravatar.cc/80?img=32" alt="avatar" />
+              <div>
+                <div class="fw-semibold">Quentin S.</div>
+                <div class="small text-secondary">Traveler</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video highlight -->
+  <section class="video-hero position-relative text-center text-white">
+    <img class="video-bg" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2070&auto=format&fit=crop" alt="mountain" />
+    <div class="video-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+      <button class="btn btn-light btn-lg rounded-circle shadow play-btn" aria-label="Play video">
+        <i class="bi bi-play-fill fs-2"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">FAQ</h3>
+      </div>
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-5 order-lg-2">
+          <img class="img-fluid rounded-3 shadow-sm" src="https://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1974&auto=format&fit=crop" alt="surfer" />
+        </div>
+        <div class="col-lg-7 order-lg-1">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q1h"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true" aria-controls="q1">What’s included in the packages?</button></h2>
+              <div id="q1" class="accordion-collapse collapse show" aria-labelledby="q1h" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Accommodation, guided tours, selected meals, and on-trip transport. Flight options available on request.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q2h"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false" aria-controls="q2">Can I customize my itinerary?</button></h2>
+              <div id="q2" class="accordion-collapse collapse" aria-labelledby="q2h" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Absolutely. Our travel designers tailor experiences to your interests, pace, and budget.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q3h"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false" aria-controls="q3">What is your cancellation policy?</button></h2>
+              <div id="q3" class="accordion-collapse collapse" aria-labelledby="q3h" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Free cancellation up to 7 days before departure on most trips. See trip details for specifics.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q4h"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false" aria-controls="q4">Do you offer group discounts?</button></h2>
+              <div id="q4" class="accordion-collapse collapse" aria-labelledby="q4h" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Yes, we offer special rates for groups of 6+ travelers.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h3 class="fw-bold">Feel Free To Connect With Us</h3>
+          <p class="text-secondary">Have questions or ready to plan your trip? Send us a message and our team will get back within 24 hours.</p>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i> 123 Explorer Ave, Wander City</li>
+            <li class="mb-2"><i class="bi bi-telephone text-primary me-2"></i> +1 800 555 0199</li>
+            <li><i class="bi bi-envelope text-primary me-2"></i> hello@travellife.com</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <form class="card border-0 shadow-sm p-3">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" placeholder="Your name" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="you@example.com" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" placeholder="How can we help?" required></textarea>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary" type="submit">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5 bg-dark text-white-50">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="text-white">About TravelLife</h5>
+          <p>We curate extraordinary journeys that immerse you in culture, nature, and adventure. Start your next chapter with us.</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-white">Footer Menu</h5>
+          <ul class="list-unstyled">
+            <li><a class="link-light link-opacity-75" href="#home">Home</a></li>
+            <li><a class="link-light link-opacity-75" href="#destinations">Destinations</a></li>
+            <li><a class="link-light link-opacity-75" href="#gallery">Gallery</a></li>
+            <li><a class="link-light link-opacity-75" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-white">Contact</h5>
+          <ul class="list-unstyled small">
+            <li><i class="bi bi-telephone me-2"></i> +1 800 555 0199</li>
+            <li><i class="bi bi-envelope me-2"></i> hello@travellife.com</li>
+            <li><i class="bi bi-globe me-2"></i> www.travellife.example</li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center pt-4 small">© <span id="year"></span> TravelLife. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
